@@ -31,14 +31,14 @@ Mail Tracker GO Fiber is a lightweight Fiber service for sending tracked Gmail m
 ## Required Environment
 
 ```env
-MAILTRUCK_SERVER_ADDRESS=:3000
+MAILTRUCK_SERVER_ADDRESS=:<PORT>
 MAILTRUCK_BASE_URL=https://your-public-tunnel.example
-MONGODB_URI=mongodb+srv://username:password@your-cluster.mongodb.net/?retryWrites=true&w=majority&appName=MailTruck
-MONGODB_DATABASE=mailtruck
-MONGODB_COLLECTION=messages
+MONGODB_URI=
+MONGODB_DATABASE=
+MONGODB_COLLECTION=
 GMAIL_SMTP_USER=your@gmail.com
 GMAIL_APP_PASSWORD=your-16-character-app-password
-GMAIL_FROM_NAME=MailTruck
+GMAIL_FROM_NAME=
 ```
 
 ## Notes
