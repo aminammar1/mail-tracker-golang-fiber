@@ -2,7 +2,6 @@
 
 Mail Tracker GO Fiber is a lightweight Fiber service for sending tracked Gmail messages and reading open activity per recipient with MongoDB Atlas storage.
 
-![Mail Tracker GO Fiber terminal](assets/mailtruck-terminal.svg)
 
 ## Stack
 
